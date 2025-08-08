@@ -1,1 +1,1 @@
-Visit the [Documentation](http://docs.mending.dev/core) for usage guide.
+Visit the <a href="http://docs.mending.dev/core" target="_blank">Documentation</a> for usage guide.
