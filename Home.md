@@ -1,1 +1,1 @@
-Visit the [Documentation](http://docs.mending.dev/core) for usage guide.
+Visit the [documentation](http://docs.mending.dev/core) for usage guide.
