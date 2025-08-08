@@ -1,1 +1,1 @@
-[Documentation](https://mending-dev.gitbook.io/docs/core)
+Visit the [Documentation](http://docs.mending.dev/core) for usage guide.
